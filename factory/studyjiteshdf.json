@@ -1,0 +1,16 @@
+{
+	"name": "studyjiteshdf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "63902e25-ec28-4d1e-98aa-9f078489e9dd",
+		"tenantId": "10a6b6f9-4534-4701-b11d-cb0f455bfc21"
+	}
+}
