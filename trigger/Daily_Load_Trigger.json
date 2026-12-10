@@ -3,17 +3,7 @@
 	"properties": {
 		"annotations": [],
 		"runtimeState": "Started",
-		"pipelines": [
-			{
-				"pipelineReference": {
-					"referenceName": "p_adls_to_adls_bronze",
-					"type": "PipelineReference"
-				},
-				"parameters": {
-					"folderDate": "@convertFromUtc(trigger().scheduledTime,'India Standard Time','yyyyMMdd')"
-				}
-			}
-		],
+		"pipelines": [],
 		"type": "ScheduleTrigger",
 		"typeProperties": {
 			"recurrence": {
